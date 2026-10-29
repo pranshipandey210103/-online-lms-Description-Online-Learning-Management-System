@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dashboard - LearnHub</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-brand">
+      <i class="fas fa-graduation-cap"></i>
+      <span>LearnHub</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a href="dashboard.html" class="active">Dashboard</a></li>
+    </ul>
+    <div class="nav-buttons" id="nav-user-area">
+      <!-- Logged in state shown by JS -->
+    </div>
+  </nav>
+
+  <!-- DASHBOARD -->
+  <div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-user" id="sidebar-user">
+        <div class="user-avatar">
+          <i class="fas fa-user-circle"></i>
+        </div>
+        <h3 id="user-name">Student</h3>
+        <p id="user-email">student@example.com</p>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="#overview" class="sidebar-link active" data-tab="overview">
+          <i class="fas fa-th-large"></i> Overview
+        </a>
+        <a href="#my-courses" class="sidebar-link" data-tab="my-courses">
+          <i class="fas fa-book"></i> My Courses
+        </a>
+        <a href="#progress" class="sidebar-link" data-tab="progress">
+          <i class="fas fa-chart-bar"></i> Progress
+        </a>
+        <a href="#quizzes" class="sidebar-link" data-tab="quizzes">
+          <i class="fas fa-question-circle"></i> Quizzes
+        </a>
+        <a href="#profile" class="sidebar-link" data-tab="profile">
+          <i class="fas fa-user-cog"></i> Profile
+        </a>
+        <a href="#" class="sidebar-link" id="logout-btn">
+          <i class="fas fa-sign-out-alt"></i> Logout
+        </a>
+      </nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+      <!-- OVERVIEW TAB -->
+      <div class="tab-content active" id="tab-overview">
+        <h1>Welcome back, <span id="welcome-name">Student</span>! 👋</h1>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-icon bg-blue"><i class="fas fa-book-open"></i></div>
+            <div class="stat-info">
+              <h3 id="enrolled-count">0</h3>
+              <p>Enrolled Courses</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon bg-green"><i class="fas fa-check-circle"></i></div>
+            <div class="stat-info">
+              <h3 id="completed-count">0</h3>
+              <p>Completed</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon bg-purple"><i class="fas fa-trophy"></i></div>
+            <div class="stat-info">
+              <h3 id="quiz-score">0%</h3>
+              <p>Avg Quiz Score</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon bg-orange"><i class="fas fa-fire"></i></div>
+            <div class="stat-info">
+              <h3 id="streak-count">0</h3>
+              <p>Day Streak</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="dashboard-section">
+          <h2>Continue Learning</h2>
+          <div class="courses-grid" id="continue-courses">
+            <div class="empty-state">
+              <i class="fas fa-book-open"></i>
+              <p>No courses enrolled yet. <a href="courses.html">Browse courses</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MY COURSES TAB -->
+      <div class="tab-content" id="tab-my-courses">
+        <h1>My Courses</h1>
+        <div class="courses-grid" id="my-courses-grid">
+          <!-- Loaded by JS -->
+        </div>
+      </div>
+
+      <!-- PROGRESS TAB -->
+      <div class="tab-content" id="tab-progress">
+        <h1>My Progress</h1>
+        <div id="progress-list">
+          <!-- Loaded by JS -->
+        </div>
+      </div>
+
+      <!-- QUIZZES TAB -->
+      <div class="tab-content" id="tab-quizzes">
+        <h1>Quiz Results</h1>
+        <div id="quiz-results-list">
+          <!-- Loaded by JS -->
+        </div>
+      </div>
+
+      <!-- PROFILE TAB -->
+      <div class="tab-content" id="tab-profile">
+        <h1>My Profile</h1>
+        <div class="profile-card">
+          <div class="profile-avatar">
+            <i class="fas fa-user-circle"></i>
+          </div>
+          <form id="profile-form" class="auth-form profile-form">
+            <div class="form-group">
+              <label><i class="fas fa-user"></i> Full Name</label>
+              <input type="text" id="profile-name" placeholder="Your name" />
+            </div>
+            <div class="form-group">
+              <label><i class="fas fa-envelope"></i> Email</label>
+              <input type="email" id="profile-email" placeholder="Your email" disabled />
+            </div>
+            <button type="submit" class="btn btn-primary">Update Profile</button>
+          </form>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="js/app.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LearnHub - Online Learning Management System</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-brand">
+      <i class="fas fa-graduation-cap"></i>
+      <span>LearnHub</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+    </ul>
+    <div class="nav-buttons">
+      <a href="login.html" class="btn btn-outline">Login</a>
+      <a href="register.html" class="btn btn-primary">Sign Up</a>
+    </div>
+    <div class="hamburger" id="hamburger">
+      <i class="fas fa-bars"></i>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Learn New Skills <span>Online</span> at Your Own Pace</h1>
+      <p>Explore 100+ courses in programming, design, business and more. Start your learning journey today!</p>
+      <div class="hero-buttons">
+        <a href="courses.html" class="btn btn-primary btn-large">Explore Courses</a>
+        <a href="register.html" class="btn btn-outline btn-large">Get Started Free</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <h3>10,000+</h3>
+          <p>Students</p>
+        </div>
+        <div class="stat">
+          <h3>100+</h3>
+          <p>Courses</p>
+        </div>
+        <div class="stat">
+          <h3>50+</h3>
+          <p>Instructors</p>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="images/hero-illustration.svg" alt="Learning" onerror="this.style.display='none'"/>
+      <div class="hero-card card-1">
+        <i class="fas fa-play-circle"></i>
+        <span>Video Lessons</span>
+      </div>
+      <div class="hero-card card-2">
+        <i class="fas fa-certificate"></i>
+        <span>Certificates</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features">
+    <h2>Why Choose <span>LearnHub?</span></h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-video"></i></div>
+        <h3>HD Video Lessons</h3>
+        <p>Watch high quality video lessons taught by expert instructors anytime, anywhere.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-tasks"></i></div>
+        <h3>Quizzes & Tests</h3>
+        <p>Test your knowledge with interactive quizzes after each lesson to track your progress.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-chart-line"></i></div>
+        <h3>Progress Tracking</h3>
+        <p>Monitor your learning journey with detailed progress reports and completion stats.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-certificate"></i></div>
+        <h3>Certificates</h3>
+        <p>Earn certificates upon course completion to showcase your new skills.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- POPULAR COURSES -->
+  <section class="popular-courses">
+    <div class="section-header">
+      <h2>Popular <span>Courses</span></h2>
+      <a href="courses.html" class="btn btn-outline">View All</a>
+    </div>
+    <div class="courses-grid" id="home-courses">
+      <!-- Courses loaded by JS -->
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <i class="fas fa-graduation-cap"></i>
+        <span>LearnHub</span>
+        <p>Making quality education accessible to everyone.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p><i class="fas fa-envelope"></i> support@learnhub.com</p>
+        <p><i class="fas fa-phone"></i> +1 234 567 890</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 LearnHub. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

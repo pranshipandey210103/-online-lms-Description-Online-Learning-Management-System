@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Course Detail - LearnHub</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-brand">
+      <i class="fas fa-graduation-cap"></i>
+      <span>LearnHub</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+    </ul>
+    <div class="nav-buttons">
+      <a href="login.html" class="btn btn-outline">Login</a>
+      <a href="register.html" class="btn btn-primary">Sign Up</a>
+    </div>
+  </nav>
+
+  <!-- COURSE DETAIL -->
+  <div class="course-detail-page" id="course-detail-container">
+    <!-- JS se load hoga -->
+  </div>
+
+  <!-- LESSONS SECTION -->
+  <section class="lessons-section" id="lessons-section" style="display:none;">
+    <div class="lessons-container">
+      <div class="lessons-list">
+        <h2><i class="fas fa-list"></i> Course Lessons</h2>
+        <div id="lessons-list">
+          <!-- Lessons loaded by JS -->
+        </div>
+      </div>
+      <div class="lesson-content" id="lesson-content">
+        <div class="lesson-placeholder">
+          <i class="fas fa-play-circle"></i>
+          <p>Select a lesson to start learning</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUIZ SECTION -->
+  <section class="quiz-section" id="quiz-section" style="display:none;">
+    <div class="quiz-container">
+      <h2><i class="fas fa-question-circle"></i> Course Quiz</h2>
+      <div id="quiz-content">
+        <!-- Quiz loaded by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <i class="fas fa-graduation-cap"></i>
+        <span>LearnHub</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 LearnHub. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/course-detail.js"></script>
+</body>
+</html>

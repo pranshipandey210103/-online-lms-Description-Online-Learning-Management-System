@@ -1,0 +1,87 @@
+// Backend course data
+module.exports = [
+  {
+    id: 1,
+    title: 'Complete Web Development Bootcamp',
+    description: 'Learn HTML, CSS, JavaScript, Node.js and MongoDB from scratch.',
+    category: 'programming',
+    instructor: 'Ali Hassan',
+    duration: '40 hours',
+    lessons: 4,
+    rating: 4.8,
+    students: 1200,
+    price: 'Free',
+    color: '#667eea',
+    icon: '💻'
+  },
+  {
+    id: 2,
+    title: 'Python for Data Science',
+    description: 'Master Python programming and data analysis with NumPy, Pandas, and Matplotlib.',
+    category: 'data-science',
+    instructor: 'Sara Khan',
+    duration: '35 hours',
+    lessons: 3,
+    rating: 4.7,
+    students: 980,
+    price: 'Free',
+    color: '#f39c12',
+    icon: '🐍'
+  },
+  {
+    id: 3,
+    title: 'UI/UX Design Fundamentals',
+    description: 'Learn the principles of great design. Create beautiful user interfaces.',
+    category: 'design',
+    instructor: 'Zainab Ahmed',
+    duration: '25 hours',
+    lessons: 2,
+    rating: 4.9,
+    students: 750,
+    price: 'Free',
+    color: '#ff6584',
+    icon: '🎨'
+  },
+  {
+    id: 4,
+    title: 'Digital Marketing Mastery',
+    description: 'Learn SEO, social media marketing, email campaigns, and analytics.',
+    category: 'business',
+    instructor: 'Omar Farooq',
+    duration: '20 hours',
+    lessons: 2,
+    rating: 4.6,
+    students: 650,
+    price: 'Free',
+    color: '#2ecc71',
+    icon: '📈'
+  },
+  {
+    id: 5,
+    title: 'React.js Complete Guide',
+    description: 'Build modern, interactive web apps with React hooks and routing.',
+    category: 'programming',
+    instructor: 'Hamza Malik',
+    duration: '45 hours',
+    lessons: 2,
+    rating: 4.9,
+    students: 1500,
+    price: 'Free',
+    color: '#00bcd4',
+    icon: '⚛️'
+  },
+  {
+    id: 6,
+    title: 'Machine Learning Basics',
+    description: 'Understand core ML concepts — algorithms, models, training, and predictions.',
+    category: 'data-science',
+    instructor: 'Ayesha Siddiqui',
+    duration: '50 hours',
+    lessons: 2,
+    rating: 4.8,
+    students: 870,
+    price: 'Free',
+    color: '#9c27b0',
+    icon: '🤖'
+  }
+];
